@@ -6,7 +6,6 @@ Aspiring Cloud Security Engineer
 - AWS Cloud Security
 - DevSecOps
 - AI Security
-- Bug Bounty
 - Python & DSA
 
 ## Projects
