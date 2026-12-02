@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Nukul 👋
 
-<!--
-**Nukul24/Nukul24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Cloud Security Engineer
 
-Here are some ideas to get you started:
+## Areas of Interest
+- AWS Cloud Security
+- DevSecOps
+- AI Security
+- Bug Bounty
+- Python & DSA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- AWS Cloud Security Labs
+- DevSecOps Security Labs
+- Bug Bounty Learning
+- Python DSA Journey
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/nukul-chavhan
