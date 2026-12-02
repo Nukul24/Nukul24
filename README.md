@@ -11,7 +11,6 @@ Aspiring Cloud Security Engineer
 ## Projects
 - AWS Cloud Security Labs
 - DevSecOps Security Labs
-- Bug Bounty Learning
 - Python DSA Journey
 
 ## Connect
